@@ -38,7 +38,7 @@ The beta installer is not code-signed yet, so Windows may show **"Windows protec
 You can verify the download: each release lists the file's SHA-256. In PowerShell:
 
 ```powershell
-Get-FileHash .\Tibia-Overlay_0.1.4_x64-setup.exe -Algorithm SHA256
+Get-FileHash .\Tibia-Overlay_0.1.5_x64-setup.exe -Algorithm SHA256
 ```
 
 Updates are signed: the app refuses any update file that wasn't signed with the project's key.
