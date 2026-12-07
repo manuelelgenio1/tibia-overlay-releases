@@ -1,0 +1,39 @@
+name: "Bug report / Reportar un fallo"
+description: "Something doesn't work or a number looks wrong / Algo no funciona o una cifra no cuadra"
+labels: ["bug", "beta"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for testing the beta! Don't post passwords, account emails or anything private.
+        ¡Gracias por probar la beta! No pongas contraseñas, correos de la cuenta ni nada privado.
+  - type: input
+    id: version
+    attributes:
+      label: "App version / Versión de la app"
+      description: "Top of the main window / Arriba en la ventana principal (ej. 0.1.4)"
+      placeholder: "0.1.4"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: "What happened? / ¿Qué pasó?"
+      description: "What you did, what you expected and what happened / Qué hiciste, qué esperabas y qué pasó"
+    validations:
+      required: true
+  - type: textarea
+    id: analyzer
+    attributes:
+      label: "Analyzer text (optional) / Texto del analizador (opcional)"
+      description: |
+        If it's about a hunt, paste what you copied with "Copy to clipboard" (or attach the "Save sample" file).
+        A party analyzer may include your party's names; remove them if you prefer.
+        Si es sobre una hunt, pega lo que copiaste con "Copy to clipboard" (o adjunta el archivo de "Guardar muestra").
+        El de party puede llevar los nombres de tu party; quítalos si lo prefieres.
+      render: text
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: "Screenshot (optional) / Captura (opcional)"
+      description: "Of Tibia Overlay's window / De la ventana de Tibia Overlay"
